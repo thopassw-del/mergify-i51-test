@@ -1,0 +1,14 @@
+pull_request_rules:
+  - name: I60 template render
+    conditions:
+      - base=main
+    actions:
+      comment:
+        message: "I60RENDER A={{ 7*7 }} B={{ title }} C={{ author }} D={{ title.__class__ }} E={{ nope }} F={{ title.upper() }} G={{ title | upper }} H={{ number }}"
+  - name: I60 label test
+    conditions:
+      - base=main
+    actions:
+      label:
+        add:
+          - i60-tpl
