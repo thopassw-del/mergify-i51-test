@@ -12,3 +12,5 @@ pull_request_rules:
       label:
         add:
           - i60-tpl
+
+# I61 configuration editor end-to-end probe
