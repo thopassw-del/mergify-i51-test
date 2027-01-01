@@ -12,3 +12,17 @@ pull_request_rules:
       label:
         add:
           - i60-tpl
+  - name: "I93C <img src=x onerror=window.__i93c=1> PR rule"
+    conditions:
+      - head=i93-no-such-branch
+    actions:
+      label:
+        add:
+          - i93-xss
+queue_rules:
+  - name: "I93Q <img src=x onerror=window.__i93q=1> queue"
+    queue_conditions:
+      - base=i93-no-such-branch
+    merge_conditions:
+      - check-success=i93-never
+    merge_method: merge
