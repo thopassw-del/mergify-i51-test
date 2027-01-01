@@ -22,7 +22,7 @@ pull_request_rules:
 queue_rules:
   - name: "I93Q <img src=x onerror=window.__i93q=1> queue"
     queue_conditions:
-      - base=i93-no-such-branch
+      - label=i93-queue
     merge_conditions:
       - check-success=i93-never
     merge_method: merge
